@@ -25,8 +25,8 @@ removed her active membership to close out the test.
 | Eligible membership | Tiana was eligible to request activation as a group member. | [Eligible assignment](screenshots/03-eligible-assignment.png) |
 | Approval required | Tiana submitted a business justification for lab ticket `SB-FIN-104`. The request showed **Pending approval**. | [Pending request](screenshots/04-pending-approval.png) |
 | Supervisor approval | I used a separate account designated as the approver to approve Tiana’s request. | |
-| Active membership | Tiana’s membership was activated after approval. | [Active membership](screenshots/05-active-membership.png) |
-| Manual removal | I manually removed Tiana’s active group membership. | [Membership after removal](screenshots/06-membership-removed.png) |
+| Active membership | Tiana’s membership was activated after approval. | [Active membership](screenshots:05-active-membership.png) |
+| Manual removal | I manually removed Tiana’s active group membership. | [Membership after removal](screenshots:06-membership-removed.png) |
 
 ## What I learned
 
